@@ -1,0 +1,17 @@
+{
+	"geode": "6.2.0",
+	"gd": {
+		"win": "2.2091",
+		"android": "2.2091",
+		"mac": "2.2091",
+		"ios": "2.2091"
+	},
+	"id": "jackaroo3007.leveldex",
+	"name": "LevelDex",
+	"version": "v1.0.0",
+	"developer": "Jackaroo3007",
+	"description": "Geometry Dash Level and Coin Tracker",
+	"dependencies": {
+		"geode.node-ids": ">=v1.23.3"
+	}
+}
